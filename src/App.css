@@ -19,6 +19,11 @@
   font-weight: 600;
 }
 
+.api-key-error {
+  font-weight: bold;
+  color: red;
+}
+
 .messages-area {
   flex: 1;
   overflow-y: auto;

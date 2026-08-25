@@ -85,12 +85,10 @@ Early-stage proof of concept. Comment-stripping works on send; comments aren't y
 visually distinguished in the input, and there's no way to view a past message's
 original text-with-comments after it's sent. No routing, no persistence, no tests.
 
-## Ideas for later
+## Docs
 
-- Syntax-highlight `//` comment lines in the textarea
-- Store and display the original (uncommented) prompt alongside the sent version
-- Support block comments or other annotation styles
-- Per-message toggle to show/hide comments in the chat history
+- [`docs/REQUIREMENTS.md`](./docs/REQUIREMENTS.md) — what the app does, in detail
+- [`docs/REMINDERS.md`](./docs/REMINDERS.md) — open questions and ideas for later
 
 ## Notes
 
